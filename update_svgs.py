@@ -268,7 +268,7 @@ def main() -> None:
             make_hero(mode, public_repos, followers, total_stars, now_utc), encoding="utf-8"
         )
         (out_dir / f"link-about-{mode}.svg").write_text(make_link_pill(mode, "About Page", "WEB", 180), encoding="utf-8")
-        (out_dir / f"link-portfolio-{mode}.svg").write_text(make_link_pill(mode, "Portfolio", "APP", 172), encoding="utf-8")
+        (out_dir / f"link-portfolio-{mode}.svg").write_text(make_link_pill(mode, "Portfolio", "PRJ", 172), encoding="utf-8")
         (out_dir / f"link-github-{mode}.svg").write_text(make_link_pill(mode, f"@{USERNAME}", "GIT", 198), encoding="utf-8")
         (out_dir / f"link-linkedin-{mode}.svg").write_text(make_link_pill(mode, "kaushalsome", "IN", 184), encoding="utf-8")
         (out_dir / f"link-repos-{mode}.svg").write_text(make_link_pill(mode, "Repositories", "DIR", 190), encoding="utf-8")
