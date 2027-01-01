@@ -9,6 +9,7 @@ from __future__ import annotations
 from datetime import datetime, timezone
 import json
 import os
+import re
 from pathlib import Path
 import urllib.error
 import urllib.request
@@ -295,6 +296,14 @@ def main() -> None:
             )
 
         (out_dir / f"stack-grid-{mode}.svg").write_text(make_stack_grid(mode), encoding="utf-8")
+
+    readme_path = out_dir / "README.md"
+    if readme_path.exists():
+        year = datetime.now(timezone.utc).year
+        readme = readme_path.read_text(encoding="utf-8")
+        updated = re.sub(r"© \d{4} Kaushal Some", f"© {year} Kaushal Some", readme)
+        if updated != readme:
+            readme_path.write_text(updated, encoding="utf-8")
 
     print(f"Updated SVGs at {now_utc}: repos={public_repos}, stars={total_stars}, followers={followers}")
 
