@@ -25,7 +25,7 @@ FALLBACK_DESC = {
     "Personal-About-Page": "Code-editor inspired page (>_ kaushal.some()) with about.py, Journey.java, os_lab.c, and connect.sh.",
     "Variable-File-Compressor": "Client-side compressor for PDF, DOCX, PNG, JPG/JPEG and WebP with a 10%–90% slider and ZIP download.",
     "File-Format-Converter": "Client-side 3-step file converter supporting 13 routes across images, TXT/MD, and PDF with zero uploads.",
-    "Projects-Portfolio": "Standalone showcase page for 2026 projects with live category filters, search, and light/dark theme toggle.",
+    "Projects-Portfolio": "Standalone showcase page for projects with live category filters, search, and light/dark theme toggle.",
 }
 
 THEMES = {
