@@ -42,7 +42,7 @@
 
 <p align="center">
   <a href="https://github.com/kaushalsome7">
-    <img src="https://ghchart.rshah.org/ea580c/kaushalsome7" alt="Kaushal Some's GitHub Contribution Graph" width="100%">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./contrib-dark.svg"><img src="./contrib-light.svg" alt="Kaushal Some's GitHub Contribution Graph" width="100%"></picture>
   </a>
 </p>
 
