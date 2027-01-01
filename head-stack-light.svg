@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="44" viewBox="0 0 1000 44">
+  <rect width="1000" height="44" fill="#faf5ec" rx="4"/>
+  <rect x="1" y="1" width="998" height="42" fill="none" stroke="#d6cab6" stroke-width="1" rx="4"/>
+  <rect x="1" y="1" width="6" height="42" fill="#ea580c" rx="2"/>
+  <text x="24" y="27" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#ea580c">02</text>
+  <line x1="60" y1="12" x2="60" y2="32" stroke="#d6cab6" stroke-width="1"/>
+  <text x="76" y="27" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700" fill="#111827" letter-spacing="1.2">TECHNICAL STACK</text>
+  <text x="976" y="27" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#4b5563" text-anchor="end" letter-spacing="0.8">SYSTEMS · WEB · DATA</text>
+</svg>

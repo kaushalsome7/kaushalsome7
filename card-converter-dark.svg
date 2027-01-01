@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="164" viewBox="0 0 490 164">
+  <defs>
+    <pattern id="cgrid-dark-DWG-03" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#211d19" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="488" height="162" rx="7" fill="#1b1815" stroke="#e5e0d8" stroke-width="1.2"/>
+  <rect x="2" y="2" width="486" height="160" rx="6" fill="url(#cgrid-dark-DWG-03)" opacity="0.7"/>
+  
+  <g stroke="#f97316" stroke-width="1.5" fill="none">
+    <path d="M8,17 V8 H17"/>
+    <path d="M473,8 H482 V17"/>
+    <path d="M8,147 V156 H17"/>
+    <path d="M473,156 H482 V147"/>
+  </g>
+
+  <text x="22" y="28" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#f97316" letter-spacing="0.8">DWG-03</text>
+  <rect x="372" y="14" width="96" height="20" rx="3" fill="#2d1a0e" stroke="#f97316" stroke-width="0.9"/>
+  <text x="420" y="28" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#f97316" text-anchor="middle">LIVE DEMO ↗</text>
+
+  <text x="22" y="57" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="800" fill="#f5f0e8">File-Format-Converter</text>
+  <text x="22" y="80" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#b8afa2">Client-side 3-step file converter supporting 13 routes</text>
+  <text x="22" y="98" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#b8afa2">across images, TXT/MD, and PDF with zero uploads.</text>
+
+  <rect x="22" y="114" width="56" height="22" rx="3" fill="#24201c" stroke="#2f2923" stroke-width="1"/><text x="50.0" y="129" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" fill="#e5e0d8" text-anchor="middle">HTML</text><rect x="86" y="114" width="79" height="22" rx="3" fill="#24201c" stroke="#2f2923" stroke-width="1"/><text x="125.4" y="129" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" fill="#e5e0d8" text-anchor="middle">Tailwind</text><rect x="172.8" y="114" width="94" height="22" rx="3" fill="#24201c" stroke="#2f2923" stroke-width="1"/><text x="219.8" y="129" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" fill="#e5e0d8" text-anchor="middle">JavaScript</text>
+  <text x="468" y="149" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#60a5fa" text-anchor="end">VIEW REPO →</text>
+</svg>
