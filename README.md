@@ -1,51 +1,51 @@
-<p>
-  <a href="https://kaushalsome7.github.io/Personal-About-Page/">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" alt="Kaushal Some — Full-Stack Developer Blueprint" width="100%"></picture>
-  </a>
-</p>
+&lt;p&gt;
+  &lt;a href=&quot;https://kaushalsome7.github.io/Personal-About-Page/&quot;&gt;
+    &lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./hero-dark.svg&quot;&gt;&lt;img src=&quot;./hero-light.svg&quot; alt=&quot;Kaushal Some — Full-Stack Developer Blueprint&quot; width=&quot;100%&quot;&gt;&lt;/picture&gt;
+  &lt;/a&gt;
+&lt;/p&gt;
 
-<p align="center">
-  <a href="https://kaushalsome7.github.io/Personal-About-Page/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-about-dark.svg"><img src="./assets/link-about-light.svg" alt="Personal About Page" height="36"></picture></a>
-  <a href="https://kaushalsome7.github.io/Projects-Portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg"><img src="./assets/link-portfolio-light.svg" alt="Projects Portfolio" height="36"></picture></a>
-  <a href="https://github.com/kaushalsome7"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-github-dark.svg"><img src="./assets/link-github-light.svg" alt="GitHub @kaushalsome7" height="36"></picture></a>
-  <a href="https://www.linkedin.com/in/kaushalsome"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><img src="./assets/link-linkedin-light.svg" alt="LinkedIn kaushalsome" height="36"></picture></a>
-  <a href="https://github.com/kaushalsome7?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-repos-dark.svg"><img src="./assets/link-repos-light.svg" alt="Repositories" height="36"></picture></a>
-</p>
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://kaushalsome7.github.io/Personal-About-Page/&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./link-about-dark.svg&quot;&gt;&lt;img src=&quot;./link-about-light.svg&quot; alt=&quot;Personal About Page&quot; height=&quot;36&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://kaushalsome7.github.io/Projects-Portfolio/&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./link-portfolio-dark.svg&quot;&gt;&lt;img src=&quot;./link-portfolio-light.svg&quot; alt=&quot;Projects Portfolio&quot; height=&quot;36&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://github.com/kaushalsome7&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./link-github-dark.svg&quot;&gt;&lt;img src=&quot;./link-github-light.svg&quot; alt=&quot;GitHub @kaushalsome7&quot; height=&quot;36&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://www.linkedin.com/in/kaushalsome&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./link-linkedin-dark.svg&quot;&gt;&lt;img src=&quot;./link-linkedin-light.svg&quot; alt=&quot;LinkedIn kaushalsome&quot; height=&quot;36&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://github.com/kaushalsome7?tab=repositories&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./link-repos-dark.svg&quot;&gt;&lt;img src=&quot;./link-repos-light.svg&quot; alt=&quot;Repositories&quot; height=&quot;36&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
+&lt;/p&gt;
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/head-repos-dark.svg"><img src="./assets/head-repos-light.svg" alt="01 Selected Repositories" width="100%"></picture>
-</p>
+&lt;p&gt;
+  &lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./head-repos-dark.svg&quot;&gt;&lt;img src=&quot;./head-repos-light.svg&quot; alt=&quot;01 Selected Repositories&quot; width=&quot;100%&quot;&gt;&lt;/picture&gt;
+&lt;/p&gt;
 
-<p>
-  <a href="https://github.com/kaushalsome7/Personal-About-Page"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-about-dark.svg"><img src="./assets/card-about-light.svg" alt="Personal-About-Page" width="49%"></picture></a>&nbsp;<a href="https://github.com/kaushalsome7/Variable-File-Compressor"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-compressor-dark.svg"><img src="./assets/card-compressor-light.svg" alt="Variable-File-Compressor" width="49%"></picture></a>
-</p>
+&lt;p&gt;
+  &lt;a href=&quot;https://github.com/kaushalsome7/Personal-About-Page&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./card-about-dark.svg&quot;&gt;&lt;img src=&quot;./card-about-light.svg&quot; alt=&quot;Personal-About-Page&quot; width=&quot;49%&quot;&gt;&lt;/picture&gt;&lt;/a&gt;&amp;nbsp;&lt;a href=&quot;https://github.com/kaushalsome7/Variable-File-Compressor&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./card-compressor-dark.svg&quot;&gt;&lt;img src=&quot;./card-compressor-light.svg&quot; alt=&quot;Variable-File-Compressor&quot; width=&quot;49%&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
+&lt;/p&gt;
 
-<p>
-  <a href="https://github.com/kaushalsome7/File-Format-Converter"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-converter-dark.svg"><img src="./assets/card-converter-light.svg" alt="File-Format-Converter" width="49%"></picture></a>&nbsp;<a href="https://github.com/kaushalsome7/Projects-Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-portfolio-dark.svg"><img src="./assets/card-portfolio-light.svg" alt="Projects-Portfolio" width="49%"></picture></a>
-</p>
+&lt;p&gt;
+  &lt;a href=&quot;https://github.com/kaushalsome7/File-Format-Converter&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./card-converter-dark.svg&quot;&gt;&lt;img src=&quot;./card-converter-light.svg&quot; alt=&quot;File-Format-Converter&quot; width=&quot;49%&quot;&gt;&lt;/picture&gt;&lt;/a&gt;&amp;nbsp;&lt;a href=&quot;https://github.com/kaushalsome7/Projects-Portfolio&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./card-portfolio-dark.svg&quot;&gt;&lt;img src=&quot;./card-portfolio-light.svg&quot; alt=&quot;Projects-Portfolio&quot; width=&quot;49%&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
+&lt;/p&gt;
 
-<p>
-  <strong>Team Project — Hotel Management &amp; Billing System:</strong> Collaborative web application built with <strong>PHP</strong> and <strong>Laravel</strong>; contributed UI element design and development, database connections, and routing.
-</p>
+&lt;p&gt;
+  &lt;strong&gt;Team Project — Hotel Management &amp;amp; Billing System:&lt;/strong&gt; Collaborative web application built with &lt;strong&gt;PHP&lt;/strong&gt; and &lt;strong&gt;Laravel&lt;/strong&gt;; contributed UI element design and development, database connections, and routing.
+&lt;/p&gt;
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/head-stack-dark.svg"><img src="./assets/head-stack-light.svg" alt="02 Technical Stack" width="100%"></picture>
-</p>
+&lt;p&gt;
+  &lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./head-stack-dark.svg&quot;&gt;&lt;img src=&quot;./head-stack-light.svg&quot; alt=&quot;02 Technical Stack&quot; width=&quot;100%&quot;&gt;&lt;/picture&gt;
+&lt;/p&gt;
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-grid-dark.svg"><img src="./assets/stack-grid-light.svg" alt="Technical Stack — Languages, Backend, Databases, Hosting" width="100%"></picture>
-</p>
+&lt;p&gt;
+  &lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./stack-grid-dark.svg&quot;&gt;&lt;img src=&quot;./stack-grid-light.svg&quot; alt=&quot;Technical Stack — Languages, Backend, Databases, Hosting&quot; width=&quot;100%&quot;&gt;&lt;/picture&gt;
+&lt;/p&gt;
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/head-activity-dark.svg"><img src="./assets/head-activity-light.svg" alt="03 Contribution Activity" width="100%"></picture>
-</p>
+&lt;p&gt;
+  &lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./head-activity-dark.svg&quot;&gt;&lt;img src=&quot;./head-activity-light.svg&quot; alt=&quot;03 Contribution Activity&quot; width=&quot;100%&quot;&gt;&lt;/picture&gt;
+&lt;/p&gt;
 
-<p align="center">
-  <a href="https://github.com/kaushalsome7">
-    <img src="https://ghchart.rshah.org/ea580c/kaushalsome7" alt="Kaushal Some's GitHub Contribution Graph" width="100%">
-  </a>
-</p>
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://github.com/kaushalsome7&quot;&gt;
+    &lt;img src=&quot;https://ghchart.rshah.org/ea580c/kaushalsome7&quot; alt=&quot;Kaushal Some&#39;s GitHub Contribution Graph&quot; width=&quot;100%&quot;&gt;
+  &lt;/a&gt;
+&lt;/p&gt;
 
-<p align="center">
-  <sub>© 2027 Kaushal Some · Siliguri, Paschim Banga, India</sub>
-</p>
+&lt;p align=&quot;center&quot;&gt;
+  &lt;sub&gt;© 2027 Kaushal Some · Siliguri, Paschim Banga, India&lt;/sub&gt;
+&lt;/p&gt;
