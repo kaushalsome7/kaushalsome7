@@ -19,34 +19,29 @@
     <path d="M974,224 H988 V210"/>
   </g>
 
-  <!-- Top spec bar -->
-  <text x="36" y="38" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#b8afa2" letter-spacing="1.4">PROFILE.SPEC // REV 2027.01</text>
+  <text x="36" y="38" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#b8afa2" letter-spacing="1.2">PROFILE.SPEC // SYNC 2027-01-01 04:16 UTC</text>
   <rect x="812" y="23" width="150" height="22" rx="3" fill="#2d1a0e" stroke="#f97316" stroke-width="1"/>
-  <text x="887" y="38" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#f97316" text-anchor="middle" letter-spacing="1">OPEN TO COLLAB</text>
+  <text x="887" y="38" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#f97316" text-anchor="middle" letter-spacing="1">LIVE STATS</text>
 
-  <!-- Brand prompt pill -->
   <text x="36" y="74" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700" fill="#f97316">&gt;_ kaushal.some()</text>
-
-  <!-- Main Name -->
   <text x="36" y="124" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" fill="#f5f0e8" letter-spacing="-1">Kaushal Some</text>
-
-  <!-- Role Subtitle -->
   <text x="36" y="156" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#b8afa2">Full-Stack Developer  ·  Software Development  ·  CS/IT Teaching  ·  OS &amp; Networking</text>
 
-  <!-- Bottom hairline & metadata -->
   <line x1="36" y1="178" x2="964" y2="178" stroke="#2f2923" stroke-width="1"/>
   <text x="36" y="202" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#b8afa2">LOC: Siliguri, Paschim Banga, India</text>
   <text x="370" y="202" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#b8afa2">EDU: BCA (2023–2026) · MCA (2026–2028) — SIT</text>
   <text x="964" y="202" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#f5f0e8" text-anchor="end">@kaushalsome7</text>
 
-  <!-- Right architectural glyph block -->
-  <g transform="translate(808, 66)">
-    <rect x="0" y="0" width="154" height="96" rx="5" fill="#1b1815" stroke="#e5e0d8" stroke-width="1.2"/>
+  <g transform="translate(808, 62)">
+    <rect x="0" y="0" width="154" height="104" rx="5" fill="#1b1815" stroke="#e5e0d8" stroke-width="1.2"/>
     <line x1="0" y1="24" x2="154" y2="24" stroke="#2f2923" stroke-width="1"/>
-    <text x="12" y="16" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#f97316">TITLE BLOCK</text>
-    <text x="142" y="16" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#b8afa2" text-anchor="end">01</text>
-    <text x="12" y="46" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#b8afa2">FOCUS</text>
-    <text x="12" y="61" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f5f0e8">Industry · Academia</text>
-    <text x="12" y="77" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f5f0e8">&amp; Research</text>
+    <text x="12" y="16" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#f97316">LIVE METRICS</text>
+    <text x="142" y="16" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#b8afa2" text-anchor="end">API</text>
+    <text x="12" y="47" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#b8afa2">REPOS</text>
+    <text x="142" y="47" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#f5f0e8" text-anchor="end">9</text>
+    <text x="12" y="69" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#b8afa2">STARS</text>
+    <text x="142" y="69" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#f5f0e8" text-anchor="end">4</text>
+    <text x="12" y="91" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#b8afa2">FOLLOWERS</text>
+    <text x="142" y="91" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#f5f0e8" text-anchor="end">1</text>
   </g>
 </svg>
