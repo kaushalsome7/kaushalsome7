@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regenerate Kaushal Some's Blueprint CAD profile SVGs with live GitHub data.
 
-Stdlib only (zero pip installs required). Writes all 28 light/dark SVGs directly
+Stdlib only (zero pip installs required). Writes all light/dark SVGs directly
 into the repository root to match README.md.
 """
 from __future__ import annotations
@@ -252,6 +252,125 @@ def make_stack_grid(mode: str) -> str:
 </svg>'''
 
 
+def fetch_contrib_calendar(username: str, year: int) -> tuple[int, list[list[dict]]]:
+    """Fetch exact calendar-year contribution grid via GitHub GraphQL API."""
+    token = os.environ.get("GITHUB_TOKEN")
+    if not token:
+        return 0, []
+    query = """
+    query($login: String!, $from: DateTime!, $to: DateTime!) {
+      user(login: $login) {
+        contributionsCollection(from: $from, to: $to) {
+          contributionCalendar {
+            totalContributions
+            weeks {
+              contributionDays {
+                date
+                contributionCount
+                weekday
+              }
+            }
+          }
+        }
+      }
+    }
+    """
+    payload = json.dumps({
+        "query": query,
+        "variables": {
+            "login": username,
+            "from": f"{year}-01-01T00:00:00Z",
+            "to": f"{year}-12-31T23:59:59Z",
+        },
+    }).encode("utf-8")
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
+            "User-Agent": "kaushalsome7-profile-updater",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        cal = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+        total = int(cal.get("totalContributions", 0))
+        weeks = [w["contributionDays"] for w in cal.get("weeks", [])]
+        return total, weeks
+    except Exception:
+        return 0, []
+
+
+def make_contrib_svg(mode: str, year: int, total: int, weeks: list[list[dict]]) -> str:
+    t = THEMES[mode]
+    if mode == "light":
+        levels = ["#ede4d5", "#fed7aa", "#fb923c", "#ea580c", "#9a3412"]
+    else:
+        levels = ["#211d19", "#5c2b10", "#9a3412", "#ea580c", "#fb923c"]
+
+    def level_color(count: int) -> str:
+        if count <= 0:
+            return levels[0]
+        if count <= 2:
+            return levels[1]
+        if count <= 5:
+            return levels[2]
+        if count <= 9:
+            return levels[3]
+        return levels[4]
+
+    cell = 13
+    gap = 4
+    step = cell + gap
+    start_x = 58
+    start_y = 54
+    months_names = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+    rects = []
+    month_labels = []
+    seen_months = set()
+
+    for wi, week in enumerate(weeks[:53]):
+        x = start_x + wi * step
+        for day in week:
+            wd = int(day.get("weekday", 0))
+            cnt = int(day.get("contributionCount", 0))
+            date_str = day.get("date", "")
+            y = start_y + wd * step
+            rects.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2.5" fill="{level_color(cnt)}"><title>{date_str}: {cnt}</title></rect>')
+            if date_str and len(date_str) >= 7:
+                m_idx = int(date_str[5:7]) - 1
+                if m_idx not in seen_months and int(date_str[8:10]) <= 7:
+                    seen_months.add(m_idx)
+                    month_labels.append(f'<text x="{x}" y="42" font-family="{FONT_MONO}" font-size="10.5" fill="{t["muted"]}">{months_names[m_idx]}</text>')
+
+    day_labels = (
+        f'<text x="48" y="{start_y + 1*step + 10}" font-family="{FONT_MONO}" font-size="10" fill="{t["muted"]}" text-anchor="end">Mon</text>'
+        f'<text x="48" y="{start_y + 3*step + 10}" font-family="{FONT_MONO}" font-size="10" fill="{t["muted"]}" text-anchor="end">Wed</text>'
+        f'<text x="48" y="{start_y + 5*step + 10}" font-family="{FONT_MONO}" font-size="10" fill="{t["muted"]}" text-anchor="end">Fri</text>'
+    )
+
+    legend_x = 815
+    legend = [f'<text x="{legend_x - 8}" y="200" font-family="{FONT_MONO}" font-size="10" fill="{t["muted"]}" text-anchor="end">Less</text>']
+    for i, c in enumerate(levels):
+        legend.append(f'<rect x="{legend_x + i*16}" y="190" width="12" height="12" rx="2" fill="{c}"/>')
+    legend.append(f'<text x="{legend_x + 5*16 + 4}" y="200" font-family="{FONT_MONO}" font-size="10" fill="{t["muted"]}">More</text>')
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="216" viewBox="0 0 1000 216">
+  <rect width="1000" height="216" fill="{t['bg']}" rx="8"/>
+  <rect x="1" y="1" width="998" height="214" fill="none" stroke="{t['grid_major']}" stroke-width="1" rx="8"/>
+  {corner_ticks(1000, 216, 10, 10, t['accent'])}
+  <text x="26" y="24" font-family="{FONT_MONO}" font-size="11.5" font-weight="700" fill="{t['text']}">{total} contributions in {year}</text>
+  <text x="974" y="24" font-family="{FONT_MONO}" font-size="10" fill="{t['muted']}" text-anchor="end">MATCHED TO GITHUB {year}</text>
+  {''.join(month_labels)}
+  {day_labels}
+  {''.join(rects)}
+  {''.join(legend)}
+</svg>"""
+
+
 def main() -> None:
     out_dir = Path(".")
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
@@ -260,6 +379,8 @@ def main() -> None:
     repos_list = fetch_json(f"https://api.github.com/users/{USERNAME}/repos?per_page=100")
     repos_by_name = {r["name"]: r for r in repos_list if isinstance(r, dict) and "name" in r}
 
+    current_year = datetime.now(timezone.utc).year
+    contrib_total, contrib_weeks = fetch_contrib_calendar(USERNAME, current_year)
     public_repos = int(user.get("public_repos", len(repos_list)))
     followers = int(user.get("followers", 0))
     total_stars = sum(int(r.get("stargazers_count", 0)) for r in repos_by_name.values())
@@ -296,6 +417,10 @@ def main() -> None:
             )
 
         (out_dir / f"stack-grid-{mode}.svg").write_text(make_stack_grid(mode), encoding="utf-8")
+        if contrib_weeks:
+            (out_dir / f"contrib-{mode}.svg").write_text(
+                make_contrib_svg(mode, current_year, contrib_total, contrib_weeks), encoding="utf-8"
+            )
 
     readme_path = out_dir / "README.md"
     if readme_path.exists():
